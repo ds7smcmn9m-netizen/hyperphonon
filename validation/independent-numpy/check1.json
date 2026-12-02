@@ -1,0 +1,164 @@
+{
+ "geom 7,3 vertex L1": {
+  "N": 16,
+  "E": 18,
+  "nb": 15,
+  "bfrac": 0.9375,
+  "lenerr": 8.881784197001252e-16,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 vertex L2": {
+  "N": 61,
+  "E": 75,
+  "nb": 45,
+  "bfrac": 0.7377049180327869,
+  "lenerr": 3.4416913763379853e-15,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 vertex L3": {
+  "N": 181,
+  "E": 228,
+  "nb": 120,
+  "bfrac": 0.6629834254143646,
+  "lenerr": 1.021405182655144e-14,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 vertex L4": {
+  "N": 496,
+  "E": 630,
+  "nb": 315,
+  "bfrac": 0.6350806451612904,
+  "lenerr": 3.730349362740526e-14,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 vertex L5": {
+  "N": 1321,
+  "E": 1683,
+  "nb": 825,
+  "bfrac": 0.6245268735806208,
+  "lenerr": 9.137135492665038e-14,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 face L1": {
+  "N": 35,
+  "E": 42,
+  "nb": 28,
+  "bfrac": 0.8,
+  "lenerr": 1.7763568394002505e-15,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 face L2": {
+  "N": 112,
+  "E": 140,
+  "nb": 77,
+  "bfrac": 0.6875,
+  "lenerr": 6.994405055138486e-15,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 face L3": {
+  "N": 315,
+  "E": 399,
+  "nb": 203,
+  "bfrac": 0.6444444444444445,
+  "lenerr": 1.8984813721090177e-14,
+  "interior_deg_ok": true
+ },
+ "geom 7,3 face L4": {
+  "N": 847,
+  "E": 1078,
+  "nb": 532,
+  "bfrac": 0.628099173553719,
+  "lenerr": 6.827871601444713e-14,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 vertex L2": {
+  "N": 29,
+  "E": 63,
+  "nb": 21,
+  "bfrac": 0.7241379310344828,
+  "lenerr": 2.4424906541753444e-15,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 vertex L3": {
+  "N": 85,
+  "E": 196,
+  "nb": 56,
+  "bfrac": 0.6588235294117647,
+  "lenerr": 8.43769498715119e-15,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 vertex L4": {
+  "N": 232,
+  "E": 546,
+  "nb": 147,
+  "bfrac": 0.6336206896551724,
+  "lenerr": 2.7755575615628914e-14,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 vertex L5": {
+  "N": 617,
+  "E": 1463,
+  "nb": 385,
+  "bfrac": 0.6239870340356564,
+  "lenerr": 8.526512829121202e-14,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 face L2": {
+  "N": 48,
+  "E": 108,
+  "nb": 33,
+  "bfrac": 0.6875,
+  "lenerr": 7.327471962526033e-15,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 face L3": {
+  "N": 135,
+  "E": 315,
+  "nb": 87,
+  "bfrac": 0.6444444444444445,
+  "lenerr": 2.220446049250313e-14,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 face L4": {
+  "N": 363,
+  "E": 858,
+  "nb": 228,
+  "bfrac": 0.628099173553719,
+  "lenerr": 6.439293542825908e-14,
+  "interior_deg_ok": true
+ },
+ "geom 3,7 face L5": {
+  "N": 960,
+  "E": 2280,
+  "nb": 597,
+  "bfrac": 0.621875,
+  "lenerr": 1.6009416015094757e-13,
+  "interior_deg_ok": true
+ },
+ "geom 8,3 vertex L2": {
+  "N": 91,
+  "E": 108,
+  "nb": 72,
+  "bfrac": 0.7912087912087912,
+  "lenerr": 9.325873406851315e-15,
+  "interior_deg_ok": true
+ },
+ "geom 8,3 face L2": {
+  "N": 200,
+  "E": 240,
+  "nb": 152,
+  "bfrac": 0.76,
+  "lenerr": 2.5202062658991053e-14,
+  "interior_deg_ok": true
+ },
+ "rigid residual C,A": [
+  3.3306690738754696e-16,
+  1.0629518099047885e-15
+ ],
+ "rigid residual 37": [
+  5.828670879282072e-16,
+  5.273559366969494e-16
+ ],
+ "FD check C": 7.85430342986615e-09,
+ "FD check A": 2.1151196349933343e-08
+}

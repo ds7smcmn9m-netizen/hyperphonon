@@ -1,0 +1,45 @@
+# Copy this file to .github/workflows/hyperphonon-pages.yml at the REPOSITORY ROOT.
+# The site stays in hyperphonon-site/; no Python code is executed or changed.
+name: Publish Hyperphonon browser site
+on:
+  push:
+    branches: [main]
+    paths: ['hyperphonon-site/**', '.github/workflows/hyperphonon-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: hyperphonon-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Regenerate single-file edition
+        working-directory: hyperphonon-site
+        run: node build-offline.mjs
+      - name: Verify browser calculations
+        working-directory: hyperphonon-site
+        run: npm test
+      - name: Prepare static files
+        run: |
+          mkdir -p _site/js
+          cp hyperphonon-site/index.html hyperphonon-site/offline.html hyperphonon-site/style.css hyperphonon-site/favicon.svg hyperphonon-site/README.md _site/
+          cp hyperphonon-site/js/*.js _site/js/
+          cp -R hyperphonon-site/validation hyperphonon-site/examples hyperphonon-site/results _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,19 @@
+{
+  "format": "hyperphonon-browser-input",
+  "version": 1,
+  "config": {
+    "p": 3,
+    "q": 7,
+    "layers": 4,
+    "convention": "faces",
+    "center": "face",
+    "model": "vector",
+    "boundary": "free",
+    "eta": 0,
+    "k": 1,
+    "mass": 1,
+    "bins": 40,
+    "radialBins": 12,
+    "tolerance": 1e-9
+  }
+}

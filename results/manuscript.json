@@ -1,0 +1,2840 @@
+{
+ "version": "2.0.0",
+ "date": "2026-12-01T21:52:09.726Z",
+ "quick": false,
+ "sizes": [
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 1,
+   "sites": 16,
+   "bonds": 18,
+   "outerShell": 15,
+   "outerFraction": 0.9375,
+   "mechanisms": 11
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 2,
+   "sites": 61,
+   "bonds": 75,
+   "outerShell": 45,
+   "outerFraction": 0.7377049180327869,
+   "mechanisms": 44
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 3,
+   "sites": 181,
+   "bonds": 228,
+   "outerShell": 120,
+   "outerFraction": 0.6629834254143646,
+   "mechanisms": 131
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 4,
+   "sites": 496,
+   "bonds": 630,
+   "outerShell": 315,
+   "outerFraction": 0.6350806451612904,
+   "mechanisms": 359
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 5,
+   "sites": 1321,
+   "bonds": 1683,
+   "outerShell": 825,
+   "outerFraction": 0.6245268735806208,
+   "mechanisms": 956
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 6,
+   "sites": 3481,
+   "bonds": 4440,
+   "outerShell": 2160,
+   "outerFraction": 0.6205113473139903,
+   "mechanisms": 2519
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 7,
+   "sites": 9136,
+   "bonds": 11658,
+   "outerShell": 5655,
+   "outerFraction": 0.6189798598949212,
+   "mechanisms": 6611
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 8,
+   "sites": 23941,
+   "bonds": 30555,
+   "outerShell": 14805,
+   "outerFraction": 0.6183952215863999,
+   "mechanisms": 17324
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 1,
+   "sites": 35,
+   "bonds": 42,
+   "outerShell": 28,
+   "outerFraction": 0.8,
+   "mechanisms": 25
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 2,
+   "sites": 112,
+   "bonds": 140,
+   "outerShell": 77,
+   "outerFraction": 0.6875,
+   "mechanisms": 81
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 3,
+   "sites": 315,
+   "bonds": 399,
+   "outerShell": 203,
+   "outerFraction": 0.6444444444444445,
+   "mechanisms": 228
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 4,
+   "sites": 847,
+   "bonds": 1078,
+   "outerShell": 532,
+   "outerFraction": 0.628099173553719,
+   "mechanisms": 613
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 5,
+   "sites": 2240,
+   "bonds": 2856,
+   "outerShell": 1393,
+   "outerFraction": 0.621875,
+   "mechanisms": 1621
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "vertex",
+   "layers": 2,
+   "sites": 29,
+   "bonds": 63,
+   "outerShell": 21,
+   "outerFraction": 0.7241379310344828,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "vertex",
+   "layers": 3,
+   "sites": 85,
+   "bonds": 196,
+   "outerShell": 56,
+   "outerFraction": 0.6588235294117647,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "vertex",
+   "layers": 4,
+   "sites": 232,
+   "bonds": 546,
+   "outerShell": 147,
+   "outerFraction": 0.6336206896551724,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "vertex",
+   "layers": 5,
+   "sites": 617,
+   "bonds": 1463,
+   "outerShell": 385,
+   "outerFraction": 0.6239870340356564,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "face",
+   "layers": 2,
+   "sites": 48,
+   "bonds": 108,
+   "outerShell": 33,
+   "outerFraction": 0.6875,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "face",
+   "layers": 3,
+   "sites": 135,
+   "bonds": 315,
+   "outerShell": 87,
+   "outerFraction": 0.6444444444444445,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "face",
+   "layers": 4,
+   "sites": 363,
+   "bonds": 858,
+   "outerShell": 228,
+   "outerFraction": 0.628099173553719,
+   "mechanisms": 0
+  },
+  {
+   "p": 3,
+   "q": 7,
+   "center": "face",
+   "layers": 5,
+   "sites": 960,
+   "bonds": 2280,
+   "outerShell": 597,
+   "outerFraction": 0.621875,
+   "mechanisms": 0
+  },
+  {
+   "p": 8,
+   "q": 3,
+   "center": "vertex",
+   "layers": 2,
+   "sites": 91,
+   "bonds": 108,
+   "outerShell": 72,
+   "outerFraction": 0.7912087912087912,
+   "mechanisms": 71
+  },
+  {
+   "p": 8,
+   "q": 3,
+   "center": "face",
+   "layers": 2,
+   "sites": 200,
+   "bonds": 240,
+   "outerShell": 152,
+   "outerFraction": 0.76,
+   "mechanisms": 157
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 5,
+   "sites": 181,
+   "bonds": 255,
+   "outerShell": 60,
+   "outerFraction": 0.3314917127071823,
+   "mechanisms": 104
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 8,
+   "sites": 433,
+   "bonds": 624,
+   "outerShell": 96,
+   "outerFraction": 0.22170900692840648,
+   "mechanisms": 239
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 14,
+   "sites": 1261,
+   "bonds": 1848,
+   "outerShell": 168,
+   "outerFraction": 0.13322759714512292,
+   "mechanisms": 671
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 20,
+   "sites": 2521,
+   "bonds": 3720,
+   "outerShell": 240,
+   "outerFraction": 0.09520031733439112,
+   "mechanisms": 1319
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "face",
+   "layers": 6,
+   "sites": 294,
+   "bonds": 420,
+   "outerShell": 78,
+   "outerFraction": 0.2653061224489796,
+   "mechanisms": 165
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "face",
+   "layers": 11,
+   "sites": 864,
+   "bonds": 1260,
+   "outerShell": 138,
+   "outerFraction": 0.1597222222222222,
+   "mechanisms": 465
+  }
+ ],
+ "sweeps": [
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 3,
+   "sites": 181,
+   "bonds": 228,
+   "lifted": 131,
+   "boundaryFraction": 0.6629834254143646,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 14,
+     "lowerCount": 14,
+     "upperWeight": 0.15941991451351253,
+     "lowerWeight": 0.9533038139148534,
+     "groupWeight": 0.753818893703553,
+     "upperEnergy": 0.08802568257368985,
+     "softWeight": 0.933393556571461,
+     "softEnergy": 0.03164127322746771,
+     "omegaMin": 0.00128669771707261,
+     "omegaTop": 0.037935995948157684,
+     "omegaNext": 0.31866106325949106,
+     "boundaryDominated": 91,
+     "zeroModes": 3,
+     "overlapUpper": 0.7774993881630439,
+     "overlapLifted": 0.9999999908624682,
+     "overlapSoft": 0.9999160107451007
+    },
+    {
+     "beta": 1,
+     "upperCount": 14,
+     "lowerCount": 14,
+     "upperWeight": 0.37606428724236407,
+     "lowerWeight": 0.9348686402272028,
+     "groupWeight": 0.7538132792814014,
+     "upperEnergy": 0.37519010772316,
+     "softWeight": 0.9312470112799458,
+     "softEnergy": 0.028652505277874146,
+     "omegaMin": 0.0013000456256671274,
+     "omegaTop": 0.038670894041126766,
+     "omegaNext": 0.3187425085927096,
+     "boundaryDominated": 98,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000153,
+     "overlapLifted": 1.0000000000000153,
+     "overlapSoft": 1.000000000000002
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 14,
+     "lowerCount": 14,
+     "upperWeight": 0.6103054655697209,
+     "lowerWeight": 0.9279456313237285,
+     "groupWeight": 0.7538104737188854,
+     "upperEnergy": 0.6209654323091789,
+     "softWeight": 0.9305945008720646,
+     "softEnergy": 0.028501160412788985,
+     "omegaMin": 0.0013041935242628863,
+     "omegaTop": 0.03936031945527899,
+     "omegaNext": 0.3187832154368592,
+     "boundaryDominated": 108,
+     "zeroModes": 3,
+     "overlapUpper": 0.7708286243678725,
+     "overlapLifted": 0.9999999969644682,
+     "overlapSoft": 0.9999943287826993
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 14,
+     "lowerCount": 14,
+     "upperWeight": 0.9106490814473437,
+     "lowerWeight": 0.9221712477826228,
+     "groupWeight": 0.7538076692510319,
+     "upperEnergy": 0.9102609237937227,
+     "softWeight": 0.9300732771068925,
+     "softEnergy": 0.028586138137988232,
+     "omegaMin": 0.0013075898566795444,
+     "omegaTop": 0.04149296074753868,
+     "omegaNext": 0.31882391178191033,
+     "boundaryDominated": 109,
+     "zeroModes": 3,
+     "overlapUpper": 0.3444130792287477,
+     "overlapLifted": 0.9999999848112141,
+     "overlapSoft": 0.9999826119184609
+    },
+    {
+     "beta": 2,
+     "upperCount": 14,
+     "lowerCount": 14,
+     "upperWeight": 0.9828765374577106,
+     "lowerWeight": 0.913207934587306,
+     "groupWeight": 0.7538020635858728,
+     "upperEnergy": 0.9790068943759204,
+     "softWeight": 0.9292760887777134,
+     "softEnergy": 0.02902512435846641,
+     "omegaMin": 0.0013130137265923378,
+     "omegaTop": 0.04754402147719139,
+     "omegaNext": 0.31890527312354394,
+     "boundaryDominated": 111,
+     "zeroModes": 3,
+     "overlapUpper": 0.22865279845597872,
+     "overlapLifted": 0.9999999394299269,
+     "overlapSoft": 0.999954534852346
+    },
+    {
+     "beta": 3,
+     "upperCount": 14,
+     "lowerCount": 14,
+     "upperWeight": 0.9903792968493592,
+     "lowerWeight": 0.9017126856517285,
+     "groupWeight": 0.7537908652426962,
+     "upperEnergy": 0.9890541050507655,
+     "softWeight": 0.9282197382074837,
+     "softEnergy": 0.03013251704707587,
+     "omegaMin": 0.001320899859438709,
+     "omegaTop": 0.05803715956467224,
+     "omegaNext": 0.3190678714671009,
+     "boundaryDominated": 101,
+     "zeroModes": 3,
+     "overlapUpper": 0.205179960815588,
+     "overlapLifted": 0.9999997575750614,
+     "overlapSoft": 0.9999014869790139
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 3,
+   "sites": 315,
+   "bonds": 399,
+   "lifted": 228,
+   "boundaryFraction": 0.6444444444444445,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 23,
+     "lowerCount": 24,
+     "upperWeight": 0.1240239515647682,
+     "lowerWeight": 0.9508348495294325,
+     "groupWeight": 0.7407810379345363,
+     "upperEnergy": 0.07445323926645041,
+     "softWeight": 0.9397305727613756,
+     "softEnergy": 0.008953192320683253,
+     "omegaMin": 0.0005923701591260828,
+     "omegaTop": 0.038513561923310465,
+     "omegaNext": 0.2898291724631205,
+     "boundaryDominated": 151,
+     "zeroModes": 3,
+     "overlapUpper": 0.868212590320925,
+     "overlapLifted": 0.9999999915219877,
+     "overlapSoft": 0.9999945517185622
+    },
+    {
+     "beta": 1,
+     "upperCount": 23,
+     "lowerCount": 24,
+     "upperWeight": 0.2933570718342835,
+     "lowerWeight": 0.9342131570145066,
+     "groupWeight": 0.7407752836542686,
+     "upperEnergy": 0.2939325136991491,
+     "softWeight": 0.9393657553138386,
+     "softEnergy": 0.009134356368652884,
+     "omegaMin": 0.0005942014374973076,
+     "omegaTop": 0.03896127771637548,
+     "omegaNext": 0.28990643740167404,
+     "boundaryDominated": 168,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000169,
+     "overlapLifted": 1.0000000000000169,
+     "overlapSoft": 1.0000000000000004
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 23,
+     "lowerCount": 24,
+     "upperWeight": 0.5598713957647089,
+     "lowerWeight": 0.9281141580752061,
+     "groupWeight": 0.7407724081198874,
+     "upperEnergy": 0.571841463966618,
+     "softWeight": 0.9392520302060972,
+     "softEnergy": 0.009531703409457441,
+     "omegaMin": 0.0005948196581538411,
+     "omegaTop": 0.039516044698622625,
+     "omegaNext": 0.28994505665936837,
+     "boundaryDominated": 181,
+     "zeroModes": 3,
+     "overlapUpper": 0.7459557903819124,
+     "overlapLifted": 0.9999999969984555,
+     "overlapSoft": 0.999999615620383
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.8910978136837345,
+     "lowerWeight": 0.923065583673488,
+     "groupWeight": 0.7407695336501791,
+     "upperEnergy": 0.8919700082273697,
+     "softWeight": 0.939158663747095,
+     "softEnergy": 0.009963860417038645,
+     "omegaMin": 0.0005953480501097383,
+     "omegaTop": 0.041464965946674814,
+     "omegaNext": 0.2899836671926721,
+     "boundaryDominated": 181,
+     "zeroModes": 3,
+     "overlapUpper": 0.2928603000674546,
+     "overlapLifted": 0.9999999847912896,
+     "overlapSoft": 0.9999988126075625
+    },
+    {
+     "beta": 2,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.9818694488764611,
+     "lowerWeight": 0.9152784666388217,
+     "groupWeight": 0.7407637878870298,
+     "upperEnergy": 0.9783400190474469,
+     "softWeight": 0.9390098093444408,
+     "softEnergy": 0.010809107735040053,
+     "omegaMin": 0.0005962369030025207,
+     "omegaTop": 0.04753646307690554,
+     "omegaNext": 0.29006086233891276,
+     "boundaryDominated": 179,
+     "zeroModes": 3,
+     "overlapUpper": 0.14826138362887223,
+     "overlapLifted": 0.9999999373396595,
+     "overlapSoft": 0.9999968458137949
+    },
+    {
+     "beta": 3,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.989818617201053,
+     "lowerWeight": 0.9053439785718366,
+     "groupWeight": 0.7407523089389507,
+     "upperEnergy": 0.9887742086065933,
+     "softWeight": 0.9387973196611622,
+     "softEnergy": 0.012218884912099832,
+     "omegaMin": 0.0005976286417116756,
+     "omegaTop": 0.05803588368194558,
+     "omegaNext": 0.2902151507498397,
+     "boundaryDominated": 175,
+     "zeroModes": 3,
+     "overlapUpper": 0.11816367426855756,
+     "overlapLifted": 0.9999997491354323,
+     "overlapSoft": 0.9999929110673729
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 4,
+   "sites": 496,
+   "bonds": 630,
+   "lifted": 359,
+   "boundaryFraction": 0.6350806451612904,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 36,
+     "lowerCount": 36,
+     "upperWeight": 0.1156169607247063,
+     "lowerWeight": 0.9488247605026133,
+     "groupWeight": 0.7342109941643895,
+     "upperEnergy": 0.06772946338936564,
+     "softWeight": 0.9428035202629662,
+     "softEnergy": 0.0038744330589403552,
+     "omegaMin": 0.00031377729364897623,
+     "omegaTop": 0.03882556359338337,
+     "omegaNext": 0.2726177631522122,
+     "boundaryDominated": 240,
+     "zeroModes": 3,
+     "overlapUpper": 0.8823192097009309,
+     "overlapLifted": 0.9999999922308298,
+     "overlapSoft": 0.9999993058295416
+    },
+    {
+     "beta": 1,
+     "upperCount": 36,
+     "lowerCount": 36,
+     "upperWeight": 0.2728831559658461,
+     "lowerWeight": 0.9338700543850182,
+     "groupWeight": 0.7342052122533453,
+     "upperEnergy": 0.27274923750076957,
+     "softWeight": 0.9427309174590592,
+     "softEnergy": 0.0042797566037072205,
+     "omegaMin": 0.0003142142502467855,
+     "omegaTop": 0.039141364611713844,
+     "omegaNext": 0.2726903081530635,
+     "boundaryDominated": 260,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000133,
+     "overlapLifted": 1.0000000000000133,
+     "overlapSoft": 1.0000000000000002
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 36,
+     "lowerCount": 36,
+     "upperWeight": 0.5435776322274584,
+     "lowerWeight": 0.9285227487453002,
+     "groupWeight": 0.7342023228781477,
+     "upperEnergy": 0.5556653512492684,
+     "softWeight": 0.942708334083675,
+     "softEnergy": 0.004577143303214643,
+     "omegaMin": 0.0003143692888566666,
+     "omegaTop": 0.03959635253444588,
+     "omegaNext": 0.27272656924478356,
+     "boundaryDominated": 288,
+     "zeroModes": 3,
+     "overlapUpper": 0.7257956040822289,
+     "overlapLifted": 0.999999997027263,
+     "overlapSoft": 0.9999999478178964
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 36,
+     "lowerCount": 36,
+     "upperWeight": 0.9072927337163801,
+     "lowerWeight": 0.9241292192844232,
+     "groupWeight": 0.7341994345499747,
+     "upperEnergy": 0.9069268416519096,
+     "softWeight": 0.942689425164056,
+     "softEnergy": 0.004882929151714741,
+     "omegaMin": 0.0003145047403447035,
+     "omegaTop": 0.04147901363110904,
+     "omegaNext": 0.27276282284229464,
+     "boundaryDominated": 284,
+     "zeroModes": 3,
+     "overlapUpper": 0.26539310795116416,
+     "overlapLifted": 0.9999999847680228,
+     "overlapSoft": 0.9999998366815757
+    },
+    {
+     "beta": 2,
+     "upperCount": 36,
+     "lowerCount": 36,
+     "upperWeight": 0.9819888376903114,
+     "lowerWeight": 0.9173848795596419,
+     "groupWeight": 0.73419366101473,
+     "upperEnergy": 0.9783563122008321,
+     "softWeight": 0.9426581950388145,
+     "softEnergy": 0.005472537006914163,
+     "omegaMin": 0.0003147385950384019,
+     "omegaTop": 0.04753719395190476,
+     "omegaNext": 0.2728353078945566,
+     "boundaryDominated": 276,
+     "zeroModes": 3,
+     "overlapUpper": 0.1351571718779188,
+     "overlapLifted": 0.9999999394173416,
+     "overlapSoft": 0.9999995564125075
+    },
+    {
+     "beta": 3,
+     "upperCount": 36,
+     "lowerCount": 36,
+     "upperWeight": 0.9899744599432329,
+     "lowerWeight": 0.9087824155995649,
+     "groupWeight": 0.734182126285843,
+     "upperEnergy": 0.9888095455194448,
+     "softWeight": 0.9426104669414986,
+     "softEnergy": 0.006478049486675436,
+     "omegaMin": 0.0003151192379697169,
+     "omegaTop": 0.05803740876680076,
+     "omegaNext": 0.27298019185454975,
+     "boundaryDominated": 268,
+     "zeroModes": 3,
+     "overlapUpper": 0.10481879700932112,
+     "overlapLifted": 0.9999997575760887,
+     "overlapSoft": 0.9999989680016735
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "face",
+   "layers": 4,
+   "sites": 847,
+   "bonds": 1078,
+   "lifted": 613,
+   "boundaryFraction": 0.628099173553719,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 63,
+     "lowerCount": 62,
+     "upperWeight": 0.11310335906489613,
+     "lowerWeight": 0.9484478778805333,
+     "groupWeight": 0.7293198354451541,
+     "upperEnergy": 0.06609345660967571,
+     "softWeight": 0.9451749569153561,
+     "softEnergy": 0.0017369207603036667,
+     "omegaMin": 0.0001396241170855687,
+     "omegaTop": 0.0391086078465374,
+     "omegaNext": 0.25620906308807845,
+     "boundaryDominated": 399,
+     "zeroModes": 3,
+     "overlapUpper": 0.8757129995566255,
+     "overlapLifted": 0.9999999924545419,
+     "overlapSoft": 0.9999999208394824
+    },
+    {
+     "beta": 1,
+     "upperCount": 63,
+     "lowerCount": 62,
+     "upperWeight": 0.27229186858979093,
+     "lowerWeight": 0.9341198354906303,
+     "groupWeight": 0.7293140692459021,
+     "upperEnergy": 0.27209346898948594,
+     "softWeight": 0.9451679898394216,
+     "softEnergy": 0.001997385237783117,
+     "omegaMin": 0.00013971343146704858,
+     "omegaTop": 0.03937321113076722,
+     "omegaNext": 0.25627475363502267,
+     "boundaryDominated": 438,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000229,
+     "overlapLifted": 1.0000000000000229,
+     "overlapSoft": 0.9999999999999984
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 63,
+     "lowerCount": 62,
+     "upperWeight": 0.5394571776268173,
+     "lowerWeight": 0.9290175896787998,
+     "groupWeight": 0.7293111877058504,
+     "upperEnergy": 0.5509660112149314,
+     "softWeight": 0.945165979556644,
+     "softEnergy": 0.0021460318110923656,
+     "omegaMin": 0.0001397456778110062,
+     "omegaTop": 0.03969785953167361,
+     "omegaNext": 0.25630758923974983,
+     "boundaryDominated": 474,
+     "zeroModes": 3,
+     "overlapUpper": 0.7289436261041327,
+     "overlapLifted": 0.999999997070524,
+     "overlapSoft": 0.9999999936566444
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 63,
+     "lowerCount": 62,
+     "upperWeight": 0.9031270487469933,
+     "lowerWeight": 0.9248302971967252,
+     "groupWeight": 0.7293083071984912,
+     "upperEnergy": 0.9031737607401625,
+     "softWeight": 0.9451642313625616,
+     "softEnergy": 0.0022956554533006815,
+     "omegaMin": 0.00013977394583061572,
+     "omegaTop": 0.041472562184605294,
+     "omegaNext": 0.2563404185427167,
+     "boundaryDominated": 474,
+     "zeroModes": 3,
+     "overlapUpper": 0.2798183282542228,
+     "overlapLifted": 0.9999999841858596,
+     "overlapSoft": 0.9999999801596713
+    },
+    {
+     "beta": 2,
+     "upperCount": 62,
+     "lowerCount": 62,
+     "upperWeight": 0.9816406402472159,
+     "lowerWeight": 0.9184077033437182,
+     "groupWeight": 0.7293025492603947,
+     "upperEnergy": 0.9781435065044589,
+     "softWeight": 0.9451610951416134,
+     "softEnergy": 0.0025854365986552235,
+     "omegaMin": 0.00013982291254988622,
+     "omegaTop": 0.047535083382008785,
+     "omegaNext": 0.2564060586833465,
+     "boundaryDominated": 461,
+     "zeroModes": 3,
+     "overlapUpper": 0.1429949138019325,
+     "overlapLifted": 0.9999999377853631,
+     "overlapSoft": 0.9999999467719414
+    },
+    {
+     "beta": 3,
+     "upperCount": 62,
+     "lowerCount": 62,
+     "upperWeight": 0.9897599618155533,
+     "lowerWeight": 0.9102182335358875,
+     "groupWeight": 0.7292910455366729,
+     "upperEnergy": 0.9887180164885929,
+     "softWeight": 0.9451554992265123,
+     "softEnergy": 0.003100399145125306,
+     "omegaMin": 0.000139903248047196,
+     "omegaTop": 0.0580356511002525,
+     "omegaNext": 0.256537268255787,
+     "boundaryDominated": 445,
+     "zeroModes": 3,
+     "overlapUpper": 0.11196480490938086,
+     "overlapLifted": 0.999999751157327,
+     "overlapSoft": 0.999999880959421
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "q": 3,
+   "center": "vertex",
+   "layers": 5,
+   "sites": 1321,
+   "bonds": 1683,
+   "lifted": 956,
+   "boundaryFraction": 0.6245268735806208,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 97,
+     "lowerCount": 96,
+     "upperWeight": 0.1090778781748163,
+     "lowerWeight": 0.9480104977187644,
+     "groupWeight": 0.7268180186836252,
+     "upperEnergy": 0.06381952768540622,
+     "softWeight": 0.9459308551789599,
+     "softEnergy": 0.0010830863792433067,
+     "omegaMin": 0.00007320153266250909,
+     "omegaTop": 0.03927352311630315,
+     "omegaNext": 0.2457613661441332,
+     "boundaryDominated": 622,
+     "zeroModes": 3,
+     "overlapUpper": 0.8756484593491562,
+     "overlapLifted": 0.9999999926386426,
+     "overlapSoft": 0.9999999813042172
+    },
+    {
+     "beta": 1,
+     "upperCount": 96,
+     "lowerCount": 96,
+     "upperWeight": 0.2562381574259219,
+     "lowerWeight": 0.9341654893530128,
+     "groupWeight": 0.7268122672395434,
+     "upperEnergy": 0.25638030249495364,
+     "softWeight": 0.9459307624216882,
+     "softEnergy": 0.001271010433858221,
+     "omegaMin": 0.00007323111138195497,
+     "omegaTop": 0.0394629134177971,
+     "omegaNext": 0.24582160412108045,
+     "boundaryDominated": 683,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000269,
+     "overlapLifted": 1.0000000000000269,
+     "overlapSoft": 0.9999999999999928
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 96,
+     "lowerCount": 96,
+     "upperWeight": 0.5268212127764598,
+     "lowerWeight": 0.9292654684801619,
+     "groupWeight": 0.7268093930662509,
+     "upperEnergy": 0.5387769602393886,
+     "softWeight": 0.9459308367616239,
+     "softEnergy": 0.0013658063342225093,
+     "omegaMin": 0.00007324187141606562,
+     "omegaTop": 0.03973652314389635,
+     "omegaNext": 0.24585171450750773,
+     "boundaryDominated": 733,
+     "zeroModes": 3,
+     "overlapUpper": 0.7301611306468572,
+     "overlapLifted": 0.9999999970834023,
+     "overlapSoft": 0.9999999983043157
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 96,
+     "lowerCount": 96,
+     "upperWeight": 0.9053042631517753,
+     "lowerWeight": 0.9252516510167585,
+     "groupWeight": 0.7268065199182517,
+     "upperEnergy": 0.9051103920746306,
+     "softWeight": 0.9459308759463678,
+     "softEnergy": 0.0014589729837274164,
+     "omegaMin": 0.00007325129239521135,
+     "omegaTop": 0.04147338241054609,
+     "omegaNext": 0.24588181932579087,
+     "boundaryDominated": 733,
+     "zeroModes": 3,
+     "overlapUpper": 0.2603443247386779,
+     "overlapLifted": 0.9999999844216668,
+     "overlapSoft": 0.9999999945456756
+    },
+    {
+     "beta": 2,
+     "upperCount": 96,
+     "lowerCount": 96,
+     "upperWeight": 0.9816174405232095,
+     "lowerWeight": 0.9191034873857274,
+     "groupWeight": 0.7268007766759912,
+     "upperEnergy": 0.9781237895633614,
+     "softWeight": 0.9459308343582444,
+     "softEnergy": 0.0016372144487919807,
+     "omegaMin": 0.00007326757406062887,
+     "omegaTop": 0.04753495802217797,
+     "omegaNext": 0.2459420127668343,
+     "boundaryDominated": 732,
+     "zeroModes": 3,
+     "overlapUpper": 0.12470039943742327,
+     "overlapLifted": 0.9999999378319154,
+     "overlapSoft": 0.9999999846761909
+    },
+    {
+     "beta": 3,
+     "upperCount": 96,
+     "lowerCount": 96,
+     "upperWeight": 0.9897542986644128,
+     "lowerWeight": 0.9112685973512847,
+     "groupWeight": 0.7267893022478402,
+     "upperEnergy": 0.9887123648737508,
+     "softWeight": 0.9459304092581802,
+     "softEnergy": 0.001954773115327983,
+     "omegaMin": 0.00007329416055902466,
+     "omegaTop": 0.05803562847400326,
+     "omegaNext": 0.2460623385261484,
+     "boundaryDominated": 694,
+     "zeroModes": 3,
+     "overlapUpper": 0.09453902089364265,
+     "overlapLifted": 0.999999751365296,
+     "overlapSoft": 0.9999999633878233
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "q": 3,
+   "center": "vertex",
+   "layers": 2,
+   "sites": 91,
+   "bonds": 108,
+   "lifted": 71,
+   "boundaryFraction": 0.7912087912087912,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 8,
+     "lowerCount": 8,
+     "upperWeight": 0.4594652492669545,
+     "lowerWeight": 0.9874002211445344,
+     "groupWeight": 0.8558342293181154,
+     "upperEnergy": 0.2569649296643518,
+     "softWeight": 0.9755120405180823,
+     "softEnergy": 0.14001674256376678,
+     "omegaMin": 0.0018272748801478314,
+     "omegaTop": 0.03635739718039436,
+     "omegaNext": 0.4227795202783193,
+     "boundaryDominated": 60,
+     "zeroModes": 3,
+     "overlapUpper": 0.5002858033573775,
+     "overlapLifted": 0.9999999871923636,
+     "overlapSoft": 0.9990485695034582
+    },
+    {
+     "beta": 1,
+     "upperCount": 8,
+     "lowerCount": 8,
+     "upperWeight": 0.7815930382776735,
+     "lowerWeight": 0.980829061686947,
+     "groupWeight": 0.8558301331286333,
+     "upperEnergy": 0.7769111729236601,
+     "softWeight": 0.9719835838966694,
+     "softEnergy": 0.10633722570484831,
+     "omegaMin": 0.0019057744652616604,
+     "omegaTop": 0.039068308672297214,
+     "omegaNext": 0.4228789410152111,
+     "boundaryDominated": 58,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000075,
+     "overlapLifted": 1.0000000000000075,
+     "overlapSoft": 1.0000000000000007
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 8,
+     "lowerCount": 8,
+     "upperWeight": 0.8692392146988185,
+     "lowerWeight": 0.9781141869028633,
+     "groupWeight": 0.855828086212287,
+     "upperEnergy": 0.8722979736943094,
+     "softWeight": 0.9709657338956597,
+     "softEnergy": 0.09986155686761067,
+     "omegaMin": 0.0019277872219786124,
+     "omegaTop": 0.041477265183962324,
+     "omegaNext": 0.422928639087453,
+     "boundaryDominated": 62,
+     "zeroModes": 3,
+     "overlapUpper": 0.9670387571015278,
+     "overlapLifted": 0.9999999964547754,
+     "overlapSoft": 0.9999454062880608
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 8,
+     "lowerCount": 8,
+     "upperWeight": 0.9197887843792245,
+     "lowerWeight": 0.9756863371000273,
+     "groupWeight": 0.8558260400801435,
+     "upperEnergy": 0.9244362009560195,
+     "softWeight": 0.9701777487791295,
+     "softEnergy": 0.09605382875984597,
+     "omegaMin": 0.0019450595188614307,
+     "omegaTop": 0.04437337261977652,
+     "omegaNext": 0.4229783289758203,
+     "boundaryDominated": 62,
+     "zeroModes": 3,
+     "overlapUpper": 0.9232181689275295,
+     "overlapLifted": 0.999999986135769,
+     "overlapSoft": 0.9998400528157725
+    },
+    {
+     "beta": 2,
+     "upperCount": 8,
+     "lowerCount": 8,
+     "upperWeight": 0.9583022480264265,
+     "lowerWeight": 0.9715302210880388,
+     "groupWeight": 0.8558219501641806,
+     "upperEnergy": 0.9635862668843009,
+     "softWeight": 0.9690202565779773,
+     "softEnergy": 0.0928092905226958,
+     "omegaMin": 0.0019715783199486052,
+     "omegaTop": 0.0503111206553647,
+     "omegaNext": 0.4230776842419202,
+     "boundaryDominated": 65,
+     "zeroModes": 3,
+     "overlapUpper": 0.8718819215702522,
+     "overlapLifted": 0.9999999466054508,
+     "overlapSoft": 0.999613271483851
+    },
+    {
+     "beta": 3,
+     "upperCount": 8,
+     "lowerCount": 8,
+     "upperWeight": 0.9773195043726205,
+     "lowerWeight": 0.9652494806814091,
+     "groupWeight": 0.8558137796957198,
+     "upperEnergy": 0.9831957598889979,
+     "softWeight": 0.9675824999394208,
+     "softEnergy": 0.09438319123710523,
+     "omegaMin": 0.002009090315320604,
+     "omegaTop": 0.06096376242494828,
+     "omegaNext": 0.4232762970199718,
+     "boundaryDominated": 65,
+     "zeroModes": 3,
+     "overlapUpper": 0.83446069084998,
+     "overlapLifted": 0.999999792480732,
+     "overlapSoft": 0.999257585209911
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "q": 3,
+   "center": "face",
+   "layers": 2,
+   "sites": 200,
+   "bonds": 240,
+   "lifted": 157,
+   "boundaryFraction": 0.76,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 16,
+     "lowerCount": 16,
+     "upperWeight": 0.3410991598916884,
+     "lowerWeight": 0.9840969319632986,
+     "groupWeight": 0.8365443296248911,
+     "upperEnergy": 0.1570667985033196,
+     "softWeight": 0.9786804197347242,
+     "softEnergy": 0.02881901177895143,
+     "omegaMin": 0.0006173168545718355,
+     "omegaTop": 0.038600604185713545,
+     "omegaNext": 0.3670894576288506,
+     "boundaryDominated": 122,
+     "zeroModes": 3,
+     "overlapUpper": 0.4919518410145042,
+     "overlapLifted": 0.9999999872220899,
+     "overlapSoft": 0.999970132212839
+    },
+    {
+     "beta": 1,
+     "upperCount": 16,
+     "lowerCount": 16,
+     "upperWeight": 0.6980043162897236,
+     "lowerWeight": 0.9781280336912302,
+     "groupWeight": 0.8365393335926008,
+     "upperEnergy": 0.693915933070777,
+     "softWeight": 0.9783420343101363,
+     "softEnergy": 0.025029213154786654,
+     "omegaMin": 0.0006230134624296146,
+     "omegaTop": 0.040301841947588304,
+     "omegaNext": 0.36719156445889517,
+     "boundaryDominated": 131,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000173,
+     "overlapLifted": 1.0000000000000173,
+     "overlapSoft": 1.0000000000000053
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 16,
+     "lowerCount": 16,
+     "upperWeight": 0.8367749722265209,
+     "lowerWeight": 0.9758135052879662,
+     "groupWeight": 0.8365368366269866,
+     "upperEnergy": 0.8413054882201203,
+     "softWeight": 0.9782570988645408,
+     "softEnergy": 0.024948501066817088,
+     "omegaMin": 0.0006247493947491514,
+     "omegaTop": 0.04203161027406885,
+     "omegaNext": 0.367242612940545,
+     "boundaryDominated": 136,
+     "zeroModes": 3,
+     "overlapUpper": 0.9058124340795831,
+     "overlapLifted": 0.9999999957666922,
+     "overlapSoft": 0.999998278022606
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 16,
+     "lowerCount": 16,
+     "upperWeight": 0.9073635043839549,
+     "lowerWeight": 0.9738156576178754,
+     "groupWeight": 0.8365343403587873,
+     "upperEnergy": 0.9131399699957502,
+     "softWeight": 0.9781933414581467,
+     "softEnergy": 0.02533658550455733,
+     "omegaMin": 0.000626180994675143,
+     "omegaTop": 0.04453007119001131,
+     "omegaNext": 0.3672936581737079,
+     "boundaryDominated": 134,
+     "zeroModes": 3,
+     "overlapUpper": 0.8568076213585805,
+     "overlapLifted": 0.9999999836194282,
+     "overlapSoft": 0.9999949481055943
+    },
+    {
+     "beta": 2,
+     "upperCount": 16,
+     "lowerCount": 16,
+     "upperWeight": 0.9548326109654207,
+     "lowerWeight": 0.9705531736092659,
+     "groupWeight": 0.8365293499057431,
+     "upperEnergy": 0.9608052017495654,
+     "softWeight": 0.9781005017971627,
+     "softEnergy": 0.02680062271848651,
+     "omegaMin": 0.0006285255442418068,
+     "omegaTop": 0.05025094876344667,
+     "omegaNext": 0.36739573901652883,
+     "boundaryDominated": 138,
+     "zeroModes": 3,
+     "overlapUpper": 0.7979707766777246,
+     "overlapLifted": 0.9999999379422335,
+     "overlapSoft": 0.9999876658859952
+    },
+    {
+     "beta": 3,
+     "upperCount": 16,
+     "lowerCount": 16,
+     "upperWeight": 0.9759957001362493,
+     "lowerWeight": 0.9659948904590583,
+     "groupWeight": 0.8365193772702514,
+     "upperEnergy": 0.9824009235954986,
+     "softWeight": 0.9779807337366468,
+     "softEnergy": 0.03059024469972186,
+     "omegaMin": 0.0006321718956858894,
+     "omegaTop": 0.06084919088151746,
+     "omegaNext": 0.36759986306955283,
+     "boundaryDominated": 136,
+     "zeroModes": 3,
+     "overlapUpper": 0.7561036125678231,
+     "overlapLifted": 0.9999997617276991,
+     "overlapSoft": 0.9999752359664345
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 5,
+   "sites": 181,
+   "bonds": 255,
+   "lifted": 104,
+   "boundaryFraction": 0.3314917127071823,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 12,
+     "lowerCount": 11,
+     "upperWeight": 0.048250871082717056,
+     "lowerWeight": 0.5566874206664635,
+     "groupWeight": 0.41504454871532387,
+     "upperEnergy": 0.02607166729309152,
+     "softWeight": 0.40233940180193273,
+     "softEnergy": 0.02506141452338874,
+     "omegaMin": 0.005700091278546554,
+     "omegaTop": 0.04103808541330444,
+     "omegaNext": 0.17215774289569213,
+     "boundaryDominated": 20,
+     "zeroModes": 3,
+     "overlapUpper": 0.9355759832223347,
+     "overlapLifted": 0.9999999972058274,
+     "overlapSoft": 0.9944049449003237
+    },
+    {
+     "beta": 1,
+     "upperCount": 12,
+     "lowerCount": 11,
+     "upperWeight": 0.16183341997081543,
+     "lowerWeight": 0.4593086790184697,
+     "groupWeight": 0.41503671750409415,
+     "upperEnergy": 0.14729402694867103,
+     "softWeight": 0.37996027352002537,
+     "softEnergy": 0.02181715197469968,
+     "omegaMin": 0.005745048070396021,
+     "omegaTop": 0.04129841747491595,
+     "omegaNext": 0.1721694058028113,
+     "boundaryDominated": 7,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000084,
+     "overlapLifted": 1.0000000000000084,
+     "overlapSoft": 1.0000000000000036
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 12,
+     "lowerCount": 11,
+     "upperWeight": 0.30651084388813843,
+     "lowerWeight": 0.443538664356117,
+     "groupWeight": 0.4150328033892598,
+     "upperEnergy": 0.3014557010072528,
+     "softWeight": 0.37568287452741334,
+     "softEnergy": 0.022350328485683697,
+     "omegaMin": 0.005759189998084884,
+     "omegaTop": 0.04165758294056646,
+     "omegaNext": 0.17217526901831426,
+     "boundaryDominated": 6,
+     "zeroModes": 3,
+     "overlapUpper": 0.9486305027901847,
+     "overlapLifted": 0.9999999977147569,
+     "overlapSoft": 0.9997879479072883
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 12,
+     "lowerCount": 11,
+     "upperWeight": 0.52206131449446,
+     "lowerWeight": 0.4315042500755155,
+     "groupWeight": 0.41502889024854456,
+     "upperEnergy": 0.528472857764641,
+     "softWeight": 0.37290490890034206,
+     "softEnergy": 0.0231865796213837,
+     "omegaMin": 0.005771141426064036,
+     "omegaTop": 0.042608692942212034,
+     "omegaNext": 0.17218115375719428,
+     "boundaryDominated": 15,
+     "zeroModes": 3,
+     "overlapUpper": 0.6883203940204203,
+     "overlapLifted": 0.9999999856041577,
+     "overlapSoft": 0.9993927914812536
+    },
+    {
+     "beta": 2,
+     "upperCount": 12,
+     "lowerCount": 11,
+     "upperWeight": 0.7716033292685388,
+     "lowerWeight": 0.41401969932003513,
+     "groupWeight": 0.4150210668275488,
+     "upperEnergy": 0.7919312324157644,
+     "softWeight": 0.36961523132115104,
+     "softEnergy": 0.025132151641745874,
+     "omegaMin": 0.0057911825305826765,
+     "omegaTop": 0.04670620485779084,
+     "omegaNext": 0.17219298887645143,
+     "boundaryDominated": 28,
+     "zeroModes": 3,
+     "overlapUpper": 0.4645656191769687,
+     "overlapLifted": 0.9999999313783899,
+     "overlapSoft": 0.9985360614613557
+    },
+    {
+     "beta": 3,
+     "upperCount": 12,
+     "lowerCount": 11,
+     "upperWeight": 0.8855179047010325,
+     "lowerWeight": 0.39264498776372997,
+     "groupWeight": 0.4150054309660752,
+     "upperEnergy": 0.9147715779565121,
+     "softWeight": 0.3668095767727483,
+     "softEnergy": 0.02890463426751654,
+     "omegaMin": 0.005822889878584092,
+     "omegaTop": 0.05566179199517859,
+     "omegaNext": 0.17221692941878045,
+     "boundaryDominated": 27,
+     "zeroModes": 3,
+     "overlapUpper": 0.31820557828342877,
+     "overlapLifted": 0.9999997208072214,
+     "overlapSoft": 0.9970142009402514
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "face",
+   "layers": 6,
+   "sites": 294,
+   "bonds": 420,
+   "lifted": 165,
+   "boundaryFraction": 0.2653061224489796,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 18,
+     "lowerCount": 17,
+     "upperWeight": 0.03213455535434128,
+     "lowerWeight": 0.45428416804115035,
+     "groupWeight": 0.3399848801853263,
+     "upperEnergy": 0.01706467161841716,
+     "softWeight": 0.30482898482816456,
+     "softEnergy": 0.00838924065393011,
+     "omegaMin": 0.004501899877509808,
+     "omegaTop": 0.04159261020896914,
+     "omegaNext": 0.13496031982353293,
+     "boundaryDominated": 23,
+     "zeroModes": 3,
+     "overlapUpper": 0.9474890008836753,
+     "overlapLifted": 0.9999999983155516,
+     "overlapSoft": 0.9997008041416777
+    },
+    {
+     "beta": 1,
+     "upperCount": 18,
+     "lowerCount": 17,
+     "upperWeight": 0.11779190987129429,
+     "lowerWeight": 0.39034028863779924,
+     "groupWeight": 0.3399780602829063,
+     "upperEnergy": 0.10643446355751751,
+     "softWeight": 0.298233908073426,
+     "softEnergy": 0.010080380150565144,
+     "omegaMin": 0.004516142659870569,
+     "omegaTop": 0.041714754437421564,
+     "omegaNext": 0.13496941723550407,
+     "boundaryDominated": 2,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000122,
+     "overlapLifted": 1.0000000000000122,
+     "overlapSoft": 1.0000000000000007
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 18,
+     "lowerCount": 17,
+     "upperWeight": 0.24704606476177007,
+     "lowerWeight": 0.3733027497961712,
+     "groupWeight": 0.33997465167911123,
+     "upperEnergy": 0.2420594566415567,
+     "softWeight": 0.2968075324958528,
+     "softEnergy": 0.010936725448303666,
+     "omegaMin": 0.004521434321912777,
+     "omegaTop": 0.041917489314198655,
+     "omegaNext": 0.13497400917170127,
+     "boundaryDominated": 2,
+     "zeroModes": 3,
+     "overlapUpper": 0.9509108846700491,
+     "overlapLifted": 0.999999998151149,
+     "overlapSoft": 0.9999807435675774
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 18,
+     "lowerCount": 17,
+     "upperWeight": 0.4507182412307271,
+     "lowerWeight": 0.36043642230278067,
+     "groupWeight": 0.3399712439337754,
+     "upperEnergy": 0.45494518952651763,
+     "softWeight": 0.29588468658083034,
+     "softEnergy": 0.01174776744333329,
+     "omegaMin": 0.004526108413676532,
+     "omegaTop": 0.042653283049429724,
+     "omegaNext": 0.13497863057074724,
+     "boundaryDominated": 10,
+     "zeroModes": 3,
+     "overlapUpper": 0.7203099975493678,
+     "overlapLifted": 0.999999988223317,
+     "overlapSoft": 0.9999401221000008
+    },
+    {
+     "beta": 2,
+     "upperCount": 18,
+     "lowerCount": 17,
+     "upperWeight": 0.7650527967816959,
+     "lowerWeight": 0.35040954049521966,
+     "groupWeight": 0.3399644308911013,
+     "upperEnergy": 0.7844996960541946,
+     "softWeight": 0.2948496670418335,
+     "softEnergy": 0.013211657806939822,
+     "omegaMin": 0.004534229179813501,
+     "omegaTop": 0.046648073560062155,
+     "omegaNext": 0.1349879637511287,
+     "boundaryDominated": 32,
+     "zeroModes": 3,
+     "overlapUpper": 0.3878888524699231,
+     "overlapLifted": 0.9999999314697458,
+     "overlapSoft": 0.9998350457973164
+    },
+    {
+     "beta": 3,
+     "upperCount": 18,
+     "lowerCount": 17,
+     "upperWeight": 0.8823135940723338,
+     "lowerWeight": 0.331105233815234,
+     "groupWeight": 0.339950813628819,
+     "upperEnergy": 0.9118556806416073,
+     "softWeight": 0.29417627217785575,
+     "softEnergy": 0.01555653814264208,
+     "omegaMin": 0.004547451964722783,
+     "omegaTop": 0.055568770102580725,
+     "omegaNext": 0.13500700624908554,
+     "boundaryDominated": 35,
+     "zeroModes": 3,
+     "overlapUpper": 0.2520422548223931,
+     "overlapLifted": 0.9999997139082052,
+     "overlapSoft": 0.9995889843805856
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 8,
+   "sites": 433,
+   "bonds": 624,
+   "lifted": 239,
+   "boundaryFraction": 0.22170900692840648,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.02210745880337479,
+     "lowerWeight": 0.4066265051238715,
+     "groupWeight": 0.2885114510441525,
+     "upperEnergy": 0.011325329961779512,
+     "softWeight": 0.249180562279213,
+     "softEnergy": 0.005211948163822704,
+     "omegaMin": 0.003716917089678873,
+     "omegaTop": 0.04186430611946654,
+     "omegaNext": 0.11133449017933054,
+     "boundaryDominated": 21,
+     "zeroModes": 3,
+     "overlapUpper": 0.9585589912317612,
+     "overlapLifted": 0.9999999989220592,
+     "overlapSoft": 0.9997782365765782
+    },
+    {
+     "beta": 1,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.08450213983903831,
+     "lowerWeight": 0.34969210889828267,
+     "groupWeight": 0.28850546984143655,
+     "upperEnergy": 0.0751684572878815,
+     "softWeight": 0.2464210985772208,
+     "softEnergy": 0.006884066210649449,
+     "omegaMin": 0.003724619246516013,
+     "omegaTop": 0.041934054327685065,
+     "omegaNext": 0.11134173833446516,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000153,
+     "overlapLifted": 1.0000000000000153,
+     "overlapSoft": 0.999999999999995
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.19861694488143958,
+     "lowerWeight": 0.3339248683204595,
+     "groupWeight": 0.28850248048560034,
+     "upperEnergy": 0.19360695710735007,
+     "softWeight": 0.24588711153663087,
+     "softEnergy": 0.007616338057506445,
+     "omegaMin": 0.0037276301719044117,
+     "omegaTop": 0.04204974892379668,
+     "omegaNext": 0.11134541463227132,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 0.9505416208492014,
+     "overlapLifted": 0.9999999985585691,
+     "overlapSoft": 0.9999810462196601
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.3827780531494644,
+     "lowerWeight": 0.3212603739246773,
+     "groupWeight": 0.2884994918990269,
+     "upperEnergy": 0.3859611951229305,
+     "softWeight": 0.24558802921737952,
+     "softEnergy": 0.008279943708462504,
+     "omegaMin": 0.0037303304840927724,
+     "omegaTop": 0.042593488681415693,
+     "omegaNext": 0.11134912679008183,
+     "boundaryDominated": 4,
+     "zeroModes": 3,
+     "overlapUpper": 0.7706351950766493,
+     "overlapLifted": 0.9999999904946626,
+     "overlapSoft": 0.9999381144010566
+    },
+    {
+     "beta": 2,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.7595350733806073,
+     "lowerWeight": 0.3028795799797616,
+     "groupWeight": 0.28849351683357555,
+     "upperEnergy": 0.7780070224804091,
+     "softWeight": 0.24536603905648316,
+     "softEnergy": 0.009423311791709823,
+     "omegaMin": 0.0037350786079814124,
+     "omegaTop": 0.04657574417700689,
+     "omegaNext": 0.11135666198167661,
+     "boundaryDominated": 32,
+     "zeroModes": 3,
+     "overlapUpper": 0.3239960328183739,
+     "overlapLifted": 0.9999999275006056,
+     "overlapSoft": 0.9998186286557468
+    },
+    {
+     "beta": 3,
+     "upperCount": 24,
+     "lowerCount": 24,
+     "upperWeight": 0.8810149106752104,
+     "lowerWeight": 0.2844515009891389,
+     "groupWeight": 0.2884815735552123,
+     "upperEnergy": 0.910075558142771,
+     "softWeight": 0.24554018554231116,
+     "softEnergy": 0.011132798566156135,
+     "omegaMin": 0.003742867366973733,
+     "omegaTop": 0.05549929607659346,
+     "omegaNext": 0.11137220053206444,
+     "boundaryDominated": 36,
+     "zeroModes": 3,
+     "overlapUpper": 0.19628374530155537,
+     "overlapLifted": 0.9999996970633701,
+     "overlapSoft": 0.9995262239139422
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "face",
+   "layers": 11,
+   "sites": 864,
+   "bonds": 1260,
+   "lifted": 465,
+   "boundaryFraction": 0.1597222222222222,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 48,
+     "lowerCount": 47,
+     "upperWeight": 0.01374443700420488,
+     "lowerWeight": 0.32093712476270814,
+     "groupWeight": 0.21249335672441275,
+     "upperEnergy": 0.006906148812930824,
+     "softWeight": 0.17407085599331898,
+     "softEnergy": 0.0025068092976818397,
+     "omegaMin": 0.0026360536672858505,
+     "omegaTop": 0.04215018113221874,
+     "omegaNext": 0.07880060891587416,
+     "boundaryDominated": 23,
+     "zeroModes": 3,
+     "overlapUpper": 0.968166847076363,
+     "overlapLifted": 0.9999999994232417,
+     "overlapSoft": 0.9999769384578843
+    },
+    {
+     "beta": 1,
+     "upperCount": 48,
+     "lowerCount": 47,
+     "upperWeight": 0.05560928595761123,
+     "lowerWeight": 0.2660942942400494,
+     "groupWeight": 0.21248877591972853,
+     "upperEnergy": 0.04902062896378357,
+     "softWeight": 0.17417882936746532,
+     "softEnergy": 0.0037200233513231596,
+     "omegaMin": 0.0026388619584127786,
+     "omegaTop": 0.04217517823143327,
+     "omegaNext": 0.07880535552747914,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000255,
+     "overlapLifted": 1.0000000000000255,
+     "overlapSoft": 1.0000000000000018
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 48,
+     "lowerCount": 47,
+     "upperWeight": 0.143828752806783,
+     "lowerWeight": 0.2522927806630287,
+     "groupWeight": 0.21248648649725874,
+     "upperEnergy": 0.1397108482850617,
+     "softWeight": 0.1743460365869079,
+     "softEnergy": 0.00421346998613392,
+     "omegaMin": 0.0026400289996802904,
+     "omegaTop": 0.04222163579893184,
+     "omegaNext": 0.07880780152581895,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 0.91997900694814,
+     "overlapLifted": 0.9999999989726781,
+     "overlapSoft": 0.9999961150462534
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 47,
+     "lowerCount": 47,
+     "upperWeight": 0.31740981022471837,
+     "lowerWeight": 0.24286399275432355,
+     "groupWeight": 0.21248419758901962,
+     "upperEnergy": 0.3195264357306123,
+     "softWeight": 0.17453917280357586,
+     "softEnergy": 0.0046469871002405155,
+     "omegaMin": 0.0026410949534803876,
+     "omegaTop": 0.042579922108788186,
+     "omegaNext": 0.07881029875940979,
+     "boundaryDominated": 3,
+     "zeroModes": 3,
+     "overlapUpper": 0.7518687244023233,
+     "overlapLifted": 0.9999999916961613,
+     "overlapSoft": 0.99998566085386
+    },
+    {
+     "beta": 2,
+     "upperCount": 47,
+     "lowerCount": 47,
+     "upperWeight": 0.6381694878373293,
+     "lowerWeight": 0.23026182521571656,
+     "groupWeight": 0.21247962081731772,
+     "upperEnergy": 0.6529391715379459,
+     "softWeight": 0.17495149306965196,
+     "softEnergy": 0.0053657656305867675,
+     "omegaMin": 0.0026429966843308874,
+     "omegaTop": 0.04650203641837755,
+     "omegaNext": 0.07881545612010095,
+     "boundaryDominated": 47,
+     "zeroModes": 3,
+     "overlapUpper": 0.3887095544774236,
+     "overlapLifted": 0.9999999302220345,
+     "overlapSoft": 0.9999501066560056
+    },
+    {
+     "beta": 3,
+     "upperCount": 47,
+     "lowerCount": 47,
+     "upperWeight": 0.8704698188614535,
+     "lowerWeight": 0.21532140111363438,
+     "groupWeight": 0.21247046692943802,
+     "upperEnergy": 0.8993689371163733,
+     "softWeight": 0.17574979695112863,
+     "softEnergy": 0.0063696833873722125,
+     "omegaMin": 0.0026461458656939297,
+     "omegaTop": 0.05542292577523239,
+     "omegaNext": 0.07882649680731414,
+     "boundaryDominated": 58,
+     "zeroModes": 3,
+     "overlapUpper": 0.14529294767770018,
+     "overlapLifted": 0.9999994915311143,
+     "overlapSoft": 0.9998424341423175
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "q": 3,
+   "center": "vertex",
+   "layers": 14,
+   "sites": 1261,
+   "bonds": 1848,
+   "lifted": 671,
+   "boundaryFraction": 0.13322759714512292,
+   "rows": [
+    {
+     "beta": 0.5,
+     "upperCount": 68,
+     "lowerCount": 69,
+     "upperWeight": 0.01054058587657382,
+     "lowerWeight": 0.28290201273188054,
+     "groupWeight": 0.1789399348286936,
+     "upperEnergy": 0.005230470762124153,
+     "softWeight": 0.14379989931304193,
+     "softEnergy": 0.0020152512085261716,
+     "omegaMin": 0.002183030707883474,
+     "omegaTop": 0.04223841174286094,
+     "omegaNext": 0.06525451202485075,
+     "boundaryDominated": 24,
+     "zeroModes": 3,
+     "overlapUpper": 0.9734898933285616,
+     "overlapLifted": 0.999999999566971,
+     "overlapSoft": 0.9999746104910876
+    },
+    {
+     "beta": 1,
+     "upperCount": 68,
+     "lowerCount": 69,
+     "upperWeight": 0.04374070585778838,
+     "lowerWeight": 0.22931256964936075,
+     "groupWeight": 0.17893601840986453,
+     "upperEnergy": 0.03834444510984142,
+     "softWeight": 0.14418789700321194,
+     "softEnergy": 0.003080918554942853,
+     "omegaMin": 0.0021849335296906898,
+     "omegaTop": 0.04225237691443595,
+     "omegaNext": 0.06525824425380071,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 1.0000000000000329,
+     "overlapLifted": 1.0000000000000329,
+     "overlapSoft": 1.0000000000000042
+    },
+    {
+     "beta": 1.25,
+     "upperCount": 68,
+     "lowerCount": 68,
+     "upperWeight": 0.11819466886340828,
+     "lowerWeight": 0.21572272625763078,
+     "groupWeight": 0.1789340609548368,
+     "upperEnergy": 0.11454984498787502,
+     "softWeight": 0.1444167719498356,
+     "softEnergy": 0.0035088739993737426,
+     "omegaMin": 0.002185736145844843,
+     "omegaTop": 0.04227902859704454,
+     "omegaNext": 0.06526019828513241,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 0.9583942927560294,
+     "overlapLifted": 0.9999999991881663,
+     "overlapSoft": 0.9999955827211495
+    },
+    {
+     "beta": 1.5,
+     "upperCount": 68,
+     "lowerCount": 68,
+     "upperWeight": 0.27354277613975986,
+     "lowerWeight": 0.20664145772924683,
+     "groupWeight": 0.17893210376603702,
+     "upperEnergy": 0.2751496885027476,
+     "softWeight": 0.1446479607246887,
+     "softEnergy": 0.003882809684905724,
+     "omegaMin": 0.0021864723743203027,
+     "omegaTop": 0.04256204065862035,
+     "omegaNext": 0.0652622159694325,
+     "boundaryDominated": 0,
+     "zeroModes": 3,
+     "overlapUpper": 0.76716663408372,
+     "overlapLifted": 0.9999999929701126,
+     "overlapSoft": 0.9999837942985832
+    },
+    {
+     "beta": 2,
+     "upperCount": 68,
+     "lowerCount": 68,
+     "upperWeight": 0.5352924398850136,
+     "lowerWeight": 0.19347611802247025,
+     "groupWeight": 0.1789281892471346,
+     "upperEnergy": 0.5476438820336439,
+     "softWeight": 0.14509714668343143,
+     "softEnergy": 0.004498196334709844,
+     "omegaMin": 0.002187790254681346,
+     "omegaTop": 0.04649049571280319,
+     "omegaNext": 0.06526645997853323,
+     "boundaryDominated": 49,
+     "zeroModes": 3,
+     "overlapUpper": 0.473475092730277,
+     "overlapLifted": 0.9999999395699409,
+     "overlapSoft": 0.9999443523468137
+    },
+    {
+     "beta": 3,
+     "upperCount": 68,
+     "lowerCount": 68,
+     "upperWeight": 0.7636199470180481,
+     "lowerWeight": 0.17812300088083122,
+     "groupWeight": 0.17892034906217957,
+     "upperEnergy": 0.7894916606857678,
+     "softWeight": 0.14590200804347925,
+     "softEnergy": 0.005343662984658677,
+     "omegaMin": 0.0021899770159321008,
+     "omegaTop": 0.055410495023360797,
+     "omegaNext": 0.06527594201247323,
+     "boundaryDominated": 63,
+     "zeroModes": 3,
+     "overlapUpper": 0.23110835984874906,
+     "overlapLifted": 0.9999993917622613,
+     "overlapSoft": 0.9998280031266074
+    }
+   ]
+  }
+ ],
+ "rigidity": [
+  {
+   "center": "vertex",
+   "layers": 3,
+   "sites": 181,
+   "thresholds": [
+    1e-14,
+    1e-13,
+    1e-12
+   ],
+   "rows": [
+    {
+     "set": "all",
+     "rows": 597,
+     "angleRows": 369,
+     "zeroModes": [
+      3,
+      3,
+      3
+     ],
+     "smallestPositive": 0.0027972745970011926
+    },
+    {
+     "set": "interior",
+     "rows": 411,
+     "angleRows": 183,
+     "zeroModes": [
+      57,
+      57,
+      57
+     ],
+     "smallestPositive": 0.006503611216737463
+    },
+    {
+     "set": "boundary",
+     "rows": 414,
+     "angleRows": 186,
+     "zeroModes": [
+      6,
+      6,
+      6
+     ],
+     "smallestPositive": 0.000016898297565265037
+    },
+    {
+     "set": "none",
+     "rows": 228,
+     "angleRows": 0,
+     "zeroModes": [
+      134,
+      134,
+      134
+     ],
+     "smallestPositive": 0.10139422963751105
+    }
+   ]
+  },
+  {
+   "center": "face",
+   "layers": 3,
+   "sites": 315,
+   "thresholds": [
+    1e-14,
+    1e-13,
+    1e-12
+   ],
+   "rows": [
+    {
+     "set": "all",
+     "rows": 1050,
+     "angleRows": 651,
+     "zeroModes": [
+      3,
+      3,
+      3
+     ],
+     "smallestPositive": 0.0005796217344466721
+    },
+    {
+     "set": "interior",
+     "rows": 735,
+     "angleRows": 336,
+     "zeroModes": [
+      94,
+      94,
+      94
+     ],
+     "smallestPositive": 0.001449847267544779
+    },
+    {
+     "set": "boundary",
+     "rows": 714,
+     "angleRows": 315,
+     "zeroModes": [
+      11,
+      11,
+      11
+     ],
+     "smallestPositive": 7.103681554006215e-7
+    },
+    {
+     "set": "none",
+     "rows": 399,
+     "angleRows": 0,
+     "zeroModes": [
+      231,
+      231,
+      231
+     ],
+     "smallestPositive": 0.08382515530400791
+    }
+   ]
+  },
+  {
+   "center": "vertex",
+   "layers": 4,
+   "sites": 496,
+   "thresholds": [
+    1e-14,
+    1e-13,
+    1e-12
+   ],
+   "rows": [
+    {
+     "set": "all",
+     "rows": 1662,
+     "angleRows": 1032,
+     "zeroModes": [
+      3,
+      3,
+      3
+     ],
+     "smallestPositive": 0.00016119442936265876
+    },
+    {
+     "set": "interior",
+     "rows": 1173,
+     "angleRows": 543,
+     "zeroModes": [
+      144,
+      144,
+      144
+     ],
+     "smallestPositive": 0.0004123827129164394
+    },
+    {
+     "set": "boundary",
+     "rows": 1119,
+     "angleRows": 489,
+     "zeroModes": [
+      18,
+      18,
+      18
+     ],
+     "smallestPositive": 5.40384692548912e-8
+    },
+    {
+     "set": "none",
+     "rows": 630,
+     "angleRows": 0,
+     "zeroModes": [
+      362,
+      362,
+      362
+     ],
+     "smallestPositive": 0.07412797526209731
+    }
+   ]
+  },
+  {
+   "center": "face",
+   "layers": 4,
+   "sites": 847,
+   "thresholds": [
+    1e-14,
+    1e-13,
+    1e-12
+   ],
+   "rows": [
+    {
+     "set": "all",
+     "rows": 2849,
+     "angleRows": 1771,
+     "zeroModes": [
+      3,
+      3,
+      3
+     ],
+     "smallestPositive": 0.00003182761879753615
+    },
+    {
+     "set": "interior",
+     "rows": 2023,
+     "angleRows": 945,
+     "zeroModes": [
+      241,
+      241,
+      241
+     ],
+     "smallestPositive": 0.00008245987616715335
+    },
+    {
+     "set": "boundary",
+     "rows": 1904,
+     "angleRows": 826,
+     "zeroModes": [
+      32,
+      32,
+      32
+     ],
+     "smallestPositive": 2.0980759352084988e-9
+    },
+    {
+     "set": "none",
+     "rows": 1078,
+     "angleRows": 0,
+     "zeroModes": [
+      616,
+      616,
+      616
+     ],
+     "smallestPositive": 0.06543245101188175
+    }
+   ]
+  }
+ ],
+ "sensitivity": [
+  {
+   "center": "vertex",
+   "h": 0.01,
+   "sites": 181,
+   "modes": 131,
+   "multiplets": 87,
+   "maxError": 0.02295240868582732,
+   "energyRange": [
+    0.028652505277874146,
+    0.9565363263557293
+   ]
+  },
+  {
+   "center": "vertex",
+   "h": 0.001,
+   "sites": 181,
+   "modes": 131,
+   "multiplets": 87,
+   "maxError": 0.0000019347913185474575,
+   "energyRange": [
+    0.028652505277874146,
+    0.9565363263557293
+   ]
+  },
+  {
+   "center": "vertex",
+   "h": 0.0003,
+   "sites": 181,
+   "modes": 131,
+   "multiplets": 87,
+   "maxError": 1.7399108709348354e-7,
+   "energyRange": [
+    0.028652505277874146,
+    0.9565363263557293
+   ]
+  },
+  {
+   "center": "face",
+   "h": 0.01,
+   "sites": 315,
+   "modes": 228,
+   "multiplets": 130,
+   "maxError": 0.051057965642455794,
+   "energyRange": [
+    0.009134356368652884,
+    0.960143264424577
+   ]
+  },
+  {
+   "center": "face",
+   "h": 0.001,
+   "sites": 315,
+   "modes": 228,
+   "multiplets": 130,
+   "maxError": 0.000011600143855705625,
+   "energyRange": [
+    0.009134356368652884,
+    0.960143264424577
+   ]
+  },
+  {
+   "center": "face",
+   "h": 0.0003,
+   "sites": 315,
+   "modes": 228,
+   "multiplets": 130,
+   "maxError": 0.000001040197649904151,
+   "energyRange": [
+    0.009134356368652884,
+    0.960143264424577
+   ]
+  }
+ ],
+ "scaling": [
+  {
+   "center": "vertex",
+   "sites": 181,
+   "etas": [
+    0.000001,
+    0.000003,
+    0.00001,
+    0.00003,
+    0.0001,
+    0.001
+   ],
+   "exponents": [
+    0.49962044006144335,
+    0.4997023512935261,
+    0.4999395067485772
+   ]
+  },
+  {
+   "center": "face",
+   "sites": 315,
+   "etas": [
+    0.000001,
+    0.000003,
+    0.00001,
+    0.00003,
+    0.0001,
+    0.001
+   ],
+   "exponents": [
+    0.49961108528848913,
+    0.4996909795063186,
+    0.4999424997866753
+   ]
+  }
+ ],
+ "disorder": [
+  {
+   "center": "vertex",
+   "sites": 181,
+   "amplitude": 0.3,
+   "count": 12,
+   "summary": [
+    {
+     "beta": 0.5,
+     "min": 0.15650245566148444,
+     "max": 0.1628656539937972,
+     "mean": 0.16035547782613227,
+     "softMin": 0.9333771395913767,
+     "spacingMin": 0.28070100733420933
+    },
+    {
+     "beta": 1,
+     "min": 0.39025005541197494,
+     "max": 0.43771432414459993,
+     "mean": 0.4114692446756765,
+     "softMin": 0.9312430732380989,
+     "spacingMin": 0.27986954297654243
+    },
+    {
+     "beta": 2,
+     "min": 0.9686572219793391,
+     "max": 0.9786061077200696,
+     "mean": 0.9742097576285947,
+     "softMin": 0.9292639528646977,
+     "spacingMin": 0.26771747200958845
+    }
+   ]
+  },
+  {
+   "center": "face",
+   "sites": 315,
+   "amplitude": 0.3,
+   "count": 12,
+   "summary": [
+    {
+     "beta": 0.5,
+     "min": 0.12336352773715012,
+     "max": 0.12658976085988352,
+     "mean": 0.12489256577103974,
+     "softMin": 0.9397226335479093,
+     "spacingMin": 0.25130334486300177
+    },
+    {
+     "beta": 1,
+     "min": 0.3233502865481165,
+     "max": 0.3890895800686663,
+     "mean": 0.35831848838477626,
+     "softMin": 0.9393602934251002,
+     "spacingMin": 0.25082935075909163
+    },
+    {
+     "beta": 2,
+     "min": 0.9647678127644863,
+     "max": 0.9787962047749351,
+     "mean": 0.9732510176042309,
+     "softMin": 0.9390053226676007,
+     "spacingMin": 0.23869202213805948
+    }
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "eta": 0,
+   "sites": [
+    11173,
+    29261
+   ],
+   "identicalThroughOrder": 16,
+   "spectralMaximum": 7,
+   "fits": {
+    "profile14": 0.7952866349632509,
+    "profile15": 0.7949111583226701,
+    "profile16": 0.7947626373651622,
+    "equal14": 0.7904690179148799,
+    "equal15": 0.7899231430681423,
+    "equal16": 0.7901317763914331
+   },
+   "range": [
+    0.7899231430681423,
+    0.7952866349632509
+   ]
+  },
+  {
+   "eta": 0.001,
+   "sites": [
+    11173,
+    29261
+   ],
+   "identicalThroughOrder": 16,
+   "spectralMaximum": 6.624534383078554,
+   "fits": {
+    "profile14": 0.7966265462223031,
+    "profile15": 0.7962813471812477,
+    "profile16": 0.7961502476996433,
+    "equal14": 0.7920479167322871,
+    "equal15": 0.7916281352293806,
+    "equal16": 0.7919551540532386
+   },
+   "range": [
+    0.7916281352293806,
+    0.7966265462223031
+   ]
+  },
+  {
+   "eta": 0.003,
+   "sites": [
+    11173,
+    29261
+   ],
+   "identicalThroughOrder": 16,
+   "spectralMaximum": 6.64676429071486,
+   "fits": {
+    "profile14": 0.7993393332519068,
+    "profile15": 0.7990546397481104,
+    "profile16": 0.7989581193376022,
+    "equal14": 0.7952491265388525,
+    "equal15": 0.7950831401991616,
+    "equal16": 0.7956474755016046
+   },
+   "range": [
+    0.7950831401991616,
+    0.7993393332519068
+   ]
+  },
+  {
+   "eta": 0.01,
+   "sites": [
+    11173,
+    29261
+   ],
+   "identicalThroughOrder": 16,
+   "spectralMaximum": 6.724587251798125,
+   "fits": {
+    "profile14": 0.8092064477406068,
+    "profile15": 0.8091316644623727,
+    "profile16": 0.8091526906255377,
+    "equal14": 0.8069259123131428,
+    "equal15": 0.8076592472371618,
+    "equal16": 0.8090543972850914
+   },
+   "range": [
+    0.8069259123131428,
+    0.8092064477406068
+   ]
+  },
+  {
+   "eta": 0.03,
+   "sites": [
+    11173,
+    29261
+   ],
+   "identicalThroughOrder": 16,
+   "spectralMaximum": 6.947093642026982,
+   "fits": {
+    "profile14": 0.8410859324403029,
+    "profile15": 0.8415640663710667,
+    "profile16": 0.8418759076465002,
+    "equal14": 0.8445636707268337,
+    "equal15": 0.8478178567713961,
+    "equal16": 0.8514590066397459
+   },
+   "range": [
+    0.8410859324403029,
+    0.8514590066397459
+   ]
+  },
+  {
+   "eta": 0.1,
+   "sites": [
+    11173,
+    29261
+   ],
+   "identicalThroughOrder": 16,
+   "spectralMaximum": 7.727628662188211,
+   "fits": {
+    "profile14": 0.996455189205578,
+    "profile15": 0.997695621448996,
+    "profile16": 0.9982970758906335,
+    "equal14": 1.016222579165334,
+    "equal15": 1.0240489875418515,
+    "equal16": 1.0311899642571636
+   },
+   "range": [
+    0.996455189205578,
+    1.0311899642571636
+   ]
+  }
+ ],
+ "triangular": [
+  {
+   "center": "vertex",
+   "layers": 4,
+   "sites": 232,
+   "eta": 0,
+   "softest": 0.01666059523391847,
+   "zeroModes": 3,
+   "spectralMaximum": 6.521885453197017,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383859165507058
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 27,
+    "fraction": 0.05818965517241379,
+    "boundaryWeight": 0.9294137688214158
+   },
+   "fitted": {
+    "threshold": 0.7949111583226701,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383859165507058
+   },
+   "fittedLow": {
+    "threshold": 0.7899231430681423,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383859165507058
+   },
+   "fittedHigh": {
+    "threshold": 0.7952866349632509,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383859165507058
+   }
+  },
+  {
+   "center": "vertex",
+   "layers": 4,
+   "sites": 232,
+   "eta": 0.01,
+   "softest": 0.017111685840689055,
+   "zeroModes": 3,
+   "spectralMaximum": 6.63324278695123,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 69,
+    "fraction": 0.14870689655172414,
+    "boundaryWeight": 0.9380729519223855
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 27,
+    "fraction": 0.05818965517241379,
+    "boundaryWeight": 0.9295437149337666
+   },
+   "fitted": {
+    "threshold": 0.8091316644623727,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383822510399407
+   },
+   "fittedLow": {
+    "threshold": 0.8069259123131428,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383822510399407
+   },
+   "fittedHigh": {
+    "threshold": 0.8092064477406068,
+    "count": 70,
+    "fraction": 0.15086206896551724,
+    "boundaryWeight": 0.9383822510399407
+   }
+  },
+  {
+   "center": "vertex",
+   "layers": 4,
+   "sites": 232,
+   "eta": 0.1,
+   "softest": 0.020725455907735627,
+   "zeroModes": 3,
+   "spectralMaximum": 7.639004975196035,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 56,
+    "fraction": 0.1206896551724138,
+    "boundaryWeight": 0.936862710368288
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 23,
+    "fraction": 0.04956896551724138,
+    "boundaryWeight": 0.931286009279874
+   },
+   "fitted": {
+    "threshold": 0.997695621448996,
+    "count": 80,
+    "fraction": 0.1724137931034483,
+    "boundaryWeight": 0.9074301698645043
+   },
+   "fittedLow": {
+    "threshold": 0.996455189205578,
+    "count": 80,
+    "fraction": 0.1724137931034483,
+    "boundaryWeight": 0.9074301698645043
+   },
+   "fittedHigh": {
+    "threshold": 1.0311899642571636,
+    "count": 91,
+    "fraction": 0.1961206896551724,
+    "boundaryWeight": 0.8897547401896705
+   }
+  },
+  {
+   "center": "vertex",
+   "layers": 5,
+   "sites": 617,
+   "eta": 0,
+   "softest": 0.0038713015870285757,
+   "zeroModes": 3,
+   "spectralMaximum": 6.602364748772178,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 185,
+    "fraction": 0.14991896272285252,
+    "boundaryWeight": 0.9388436700644532
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 70,
+    "fraction": 0.05672609400324149,
+    "boundaryWeight": 0.9306820632510925
+   },
+   "fitted": {
+    "threshold": 0.7949111583226701,
+    "count": 185,
+    "fraction": 0.14991896272285252,
+    "boundaryWeight": 0.9388436700644532
+   },
+   "fittedLow": {
+    "threshold": 0.7899231430681423,
+    "count": 182,
+    "fraction": 0.14748784440842788,
+    "boundaryWeight": 0.9384924031334647
+   },
+   "fittedHigh": {
+    "threshold": 0.7952866349632509,
+    "count": 185,
+    "fraction": 0.14991896272285252,
+    "boundaryWeight": 0.9388436700644532
+   }
+  },
+  {
+   "center": "vertex",
+   "layers": 5,
+   "sites": 617,
+   "eta": 0.01,
+   "softest": 0.003976094470909046,
+   "zeroModes": 3,
+   "spectralMaximum": 6.714454363871926,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 179,
+    "fraction": 0.14505672609400325,
+    "boundaryWeight": 0.9383625204300142
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 69,
+    "fraction": 0.055915721231766614,
+    "boundaryWeight": 0.9308631456832834
+   },
+   "fitted": {
+    "threshold": 0.8091316644623727,
+    "count": 182,
+    "fraction": 0.14748784440842788,
+    "boundaryWeight": 0.9385096350727922
+   },
+   "fittedLow": {
+    "threshold": 0.8069259123131428,
+    "count": 182,
+    "fraction": 0.14748784440842788,
+    "boundaryWeight": 0.9385096350727922
+   },
+   "fittedHigh": {
+    "threshold": 0.8092064477406068,
+    "count": 182,
+    "fraction": 0.14748784440842788,
+    "boundaryWeight": 0.9385096350727922
+   }
+  },
+  {
+   "center": "vertex",
+   "layers": 5,
+   "sites": 617,
+   "eta": 0.1,
+   "softest": 0.004815817401915322,
+   "zeroModes": 3,
+   "spectralMaximum": 7.726195469154459,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 147,
+    "fraction": 0.11912479740680713,
+    "boundaryWeight": 0.9371282789464698
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 59,
+    "fraction": 0.04781199351701783,
+    "boundaryWeight": 0.9327608034250293
+   },
+   "fitted": {
+    "threshold": 0.997695621448996,
+    "count": 211,
+    "fraction": 0.17098865478119935,
+    "boundaryWeight": 0.9067611066962391
+   },
+   "fittedLow": {
+    "threshold": 0.996455189205578,
+    "count": 209,
+    "fraction": 0.1693679092382496,
+    "boundaryWeight": 0.9093035081716216
+   },
+   "fittedHigh": {
+    "threshold": 1.0311899642571636,
+    "count": 245,
+    "fraction": 0.19854132901134522,
+    "boundaryWeight": 0.8847075253484649
+   }
+  },
+  {
+   "center": "face",
+   "layers": 4,
+   "sites": 363,
+   "eta": 0,
+   "softest": 0.00874247501030321,
+   "zeroModes": 3,
+   "spectralMaximum": 6.568944346067954,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 109,
+    "fraction": 0.15013774104683195,
+    "boundaryWeight": 0.9386277622484076
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 41,
+    "fraction": 0.05647382920110193,
+    "boundaryWeight": 0.930219219779963
+   },
+   "fitted": {
+    "threshold": 0.7949111583226701,
+    "count": 109,
+    "fraction": 0.15013774104683195,
+    "boundaryWeight": 0.9386277622484076
+   },
+   "fittedLow": {
+    "threshold": 0.7899231430681423,
+    "count": 108,
+    "fraction": 0.1487603305785124,
+    "boundaryWeight": 0.9384253112781255
+   },
+   "fittedHigh": {
+    "threshold": 0.7952866349632509,
+    "count": 109,
+    "fraction": 0.15013774104683195,
+    "boundaryWeight": 0.9386277622484076
+   }
+  },
+  {
+   "center": "face",
+   "layers": 4,
+   "sites": 363,
+   "eta": 0.01,
+   "softest": 0.00897906911728879,
+   "zeroModes": 3,
+   "spectralMaximum": 6.680804261818315,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 107,
+    "fraction": 0.14738292011019283,
+    "boundaryWeight": 0.9382533153632863
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 41,
+    "fraction": 0.05647382920110193,
+    "boundaryWeight": 0.9303392052481918
+   },
+   "fitted": {
+    "threshold": 0.8091316644623727,
+    "count": 108,
+    "fraction": 0.1487603305785124,
+    "boundaryWeight": 0.9384372022989216
+   },
+   "fittedLow": {
+    "threshold": 0.8069259123131428,
+    "count": 108,
+    "fraction": 0.1487603305785124,
+    "boundaryWeight": 0.9384372022989216
+   },
+   "fittedHigh": {
+    "threshold": 0.8092064477406068,
+    "count": 108,
+    "fraction": 0.1487603305785124,
+    "boundaryWeight": 0.9384372022989216
+   }
+  },
+  {
+   "center": "face",
+   "layers": 4,
+   "sites": 363,
+   "eta": 0.1,
+   "softest": 0.010874793070639821,
+   "zeroModes": 3,
+   "spectralMaximum": 7.690704018038831,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 87,
+    "fraction": 0.11983471074380166,
+    "boundaryWeight": 0.9369915203206046
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 35,
+    "fraction": 0.048209366391184574,
+    "boundaryWeight": 0.9322191078203431
+   },
+   "fitted": {
+    "threshold": 0.997695621448996,
+    "count": 125,
+    "fraction": 0.1721763085399449,
+    "boundaryWeight": 0.9056530721477603
+   },
+   "fittedLow": {
+    "threshold": 0.996455189205578,
+    "count": 125,
+    "fraction": 0.1721763085399449,
+    "boundaryWeight": 0.9056530721477603
+   },
+   "fittedHigh": {
+    "threshold": 1.0311899642571636,
+    "count": 144,
+    "fraction": 0.19834710743801653,
+    "boundaryWeight": 0.8858648731280632
+   }
+  },
+  {
+   "center": "face",
+   "layers": 5,
+   "sites": 960,
+   "eta": 0,
+   "softest": 0.0020252125991564794,
+   "zeroModes": 3,
+   "spectralMaximum": 6.630279594476704,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 285,
+    "fraction": 0.1484375,
+    "boundaryWeight": 0.9387522376025587
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 108,
+    "fraction": 0.05625,
+    "boundaryWeight": 0.9309546097202338
+   },
+   "fitted": {
+    "threshold": 0.7949111583226701,
+    "count": 285,
+    "fraction": 0.1484375,
+    "boundaryWeight": 0.9387522376025587
+   },
+   "fittedLow": {
+    "threshold": 0.7899231430681423,
+    "count": 282,
+    "fraction": 0.146875,
+    "boundaryWeight": 0.9385316673008413
+   },
+   "fittedHigh": {
+    "threshold": 0.7952866349632509,
+    "count": 285,
+    "fraction": 0.1484375,
+    "boundaryWeight": 0.9387522376025587
+   }
+  },
+  {
+   "center": "face",
+   "layers": 5,
+   "sites": 960,
+   "eta": 0.01,
+   "softest": 0.0020800049952057215,
+   "zeroModes": 3,
+   "spectralMaximum": 6.742626367227154,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 279,
+    "fraction": 0.1453125,
+    "boundaryWeight": 0.9384284835509569
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 107,
+    "fraction": 0.05572916666666667,
+    "boundaryWeight": 0.9311151093278874
+   },
+   "fitted": {
+    "threshold": 0.8091316644623727,
+    "count": 282,
+    "fraction": 0.146875,
+    "boundaryWeight": 0.9385505542508455
+   },
+   "fittedLow": {
+    "threshold": 0.8069259123131428,
+    "count": 282,
+    "fraction": 0.146875,
+    "boundaryWeight": 0.9385505542508455
+   },
+   "fittedHigh": {
+    "threshold": 0.8092064477406068,
+    "count": 282,
+    "fraction": 0.146875,
+    "boundaryWeight": 0.9385505542508455
+   }
+  },
+  {
+   "center": "face",
+   "layers": 5,
+   "sites": 960,
+   "eta": 0.1,
+   "softest": 0.002519095729916322,
+   "zeroModes": 3,
+   "spectralMaximum": 7.7564918578107855,
+   "fixed": {
+    "threshold": 0.795,
+    "count": 227,
+    "fraction": 0.11822916666666666,
+    "boundaryWeight": 0.9370766416297949
+   },
+   "energyCutoff": {
+    "threshold": 0.2891366458960192,
+    "count": 91,
+    "fraction": 0.04739583333333333,
+    "boundaryWeight": 0.9330833718490552
+   },
+   "fitted": {
+    "threshold": 0.997695621448996,
+    "count": 328,
+    "fraction": 0.17083333333333334,
+    "boundaryWeight": 0.9069734378263502
+   },
+   "fittedLow": {
+    "threshold": 0.996455189205578,
+    "count": 326,
+    "fraction": 0.16979166666666667,
+    "boundaryWeight": 0.9085067700694138
+   },
+   "fittedHigh": {
+    "threshold": 1.0311899642571636,
+    "count": 381,
+    "fraction": 0.1984375,
+    "boundaryWeight": 0.884331644875847
+   }
+  }
+ ]
+}

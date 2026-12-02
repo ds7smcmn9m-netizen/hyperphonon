@@ -1,0 +1,17 @@
+center,layers,sites,retained_angles,angle_rows,zero_modes_1e-14,zero_modes_1e-13,zero_modes_1e-12
+vertex,3,181,all,369,3,3,3
+vertex,3,181,interior,183,57,57,57
+vertex,3,181,boundary,186,6,6,6
+vertex,3,181,none,0,134,134,134
+face,3,315,all,651,3,3,3
+face,3,315,interior,336,94,94,94
+face,3,315,boundary,315,11,11,11
+face,3,315,none,0,231,231,231
+vertex,4,496,all,1032,3,3,3
+vertex,4,496,interior,543,144,144,144
+vertex,4,496,boundary,489,18,18,18
+vertex,4,496,none,0,362,362,362
+face,4,847,all,1771,3,3,3
+face,4,847,interior,945,241,241,241
+face,4,847,boundary,826,32,32,32
+face,4,847,none,0,616,616,616

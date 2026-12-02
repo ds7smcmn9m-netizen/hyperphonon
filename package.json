@@ -1,0 +1,13 @@
+{
+  "name": "hyperphonon-site",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 4173",
+    "build": "node build-offline.mjs",
+    "reproduce": "node scripts/reproduce-manuscript.mjs",
+    "reproduce:quick": "node scripts/reproduce-manuscript.mjs --quick"
+  }
+}

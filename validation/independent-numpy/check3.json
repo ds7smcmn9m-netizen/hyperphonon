@@ -1,0 +1,163 @@
+{
+ "37 vertex N617 eta0.0 zeros(|lam|<1e-10), softest, lam_max": [
+  3,
+  0.0038713015884182596,
+  6.60236474877196
+ ],
+ "37 vertex N617 eta0.0 counts": {
+  "0.795": [
+   185,
+   14.991896272285251
+  ],
+  "eps0.0836": [
+   70,
+   5.672609400324149
+  ],
+  "fit_p15": [
+   328,
+   26.580226904376012
+  ],
+  "fit_lo": [
+   328,
+   26.580226904376012
+  ],
+  "fit_hi": [
+   354,
+   28.687196110210696
+  ]
+ },
+ "37 vertex N617 eta0.1 zeros(|lam|<1e-10), softest, lam_max": [
+  3,
+  0.004815817402950259,
+  7.7261954691542565
+ ],
+ "37 vertex N617 eta0.1 counts": {
+  "0.795": [
+   147,
+   11.912479740680713
+  ],
+  "eps0.0836": [
+   59,
+   4.781199351701783
+  ],
+  "fit_p15": [
+   211,
+   17.098865478119937
+  ],
+  "fit_lo": [
+   209,
+   16.936790923824958
+  ],
+  "fit_hi": [
+   245,
+   19.854132901134523
+  ]
+ },
+ "37 vertex N617 eta0.1 bw below fitted edge (nonrigid), shell frac": [
+  0.9067611066962376,
+  0.6239870340356564
+ ],
+ "37 face N960 eta0.0 zeros(|lam|<1e-10), softest, lam_max": [
+  3,
+  0.0020252126006296734,
+  6.63027959447668
+ ],
+ "37 face N960 eta0.0 counts": {
+  "0.795": [
+   285,
+   14.84375
+  ],
+  "eps0.0836": [
+   108,
+   5.625
+  ],
+  "fit_p15": [
+   509,
+   26.510416666666668
+  ],
+  "fit_lo": [
+   509,
+   26.510416666666668
+  ],
+  "fit_hi": [
+   551,
+   28.697916666666668
+  ]
+ },
+ "37 face N960 eta0.1 zeros(|lam|<1e-10), softest, lam_max": [
+  3,
+  0.002519095731051948,
+  7.756491857810792
+ ],
+ "37 face N960 eta0.1 counts": {
+  "0.795": [
+   227,
+   11.822916666666666
+  ],
+  "eps0.0836": [
+   91,
+   4.739583333333333
+  ],
+  "fit_p15": [
+   328,
+   17.083333333333332
+  ],
+  "fit_lo": [
+   326,
+   16.979166666666668
+  ],
+  "fit_hi": [
+   381,
+   19.84375
+  ]
+ },
+ "37 face N960 eta0.1 bw below fitted edge (nonrigid), shell frac": [
+  0.9069734378263481,
+  0.621875
+ ],
+ "ball sizes": [
+  11173,
+  29261
+ ],
+ "eta0.0 first orders where radius-8 and radius-9 shifted moments differ": [],
+ "eta0.0 max rel diff through 14": 0.0,
+ "eta0.0 fits": {
+  "profile14": 0.795287,
+  "profile15": 0.794911,
+  "profile16": 0.794763,
+  "equal14": 0.790469,
+  "equal15": 0.789923,
+  "equal16": 0.790132
+ },
+ "eta0.0 H monotone in (0,1]": true,
+ "eta0.01 first orders where radius-8 and radius-9 shifted moments differ": [],
+ "eta0.01 max rel diff through 14": 0.0,
+ "eta0.01 fits": {
+  "profile14": 0.809206,
+  "profile15": 0.809132,
+  "profile16": 0.809153,
+  "equal14": 0.806926,
+  "equal15": 0.807659,
+  "equal16": 0.809054
+ },
+ "eta0.01 H monotone in (0,1]": true,
+ "eta0.1 first orders where radius-8 and radius-9 shifted moments differ": [],
+ "eta0.1 max rel diff through 14": 0.0,
+ "eta0.1 fits": {
+  "profile14": 0.996455,
+  "profile15": 0.997696,
+  "profile16": 0.998297,
+  "equal14": 1.016223,
+  "equal15": 1.024049,
+  "equal16": 1.03119
+ },
+ "eta0.1 H monotone in (0,1]": true,
+ "eta0.01 paired shift range": [
+  0.01392,
+  0.018923
+ ],
+ "eta0.1 paired shift range": [
+  0.201169,
+  0.241058
+ ]
+}

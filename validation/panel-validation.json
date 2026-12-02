@@ -1,0 +1,27 @@
+{
+  "version": "1.2.0",
+  "defaultFit": {
+    "gapRatio": 0.06869496321379498,
+    "energyGap": 0.6318837496257717,
+    "omega": 0.7949111583225962,
+    "ratioHalf": 0.0006859606530786558,
+    "omegaHalf": 0.003968833752814202,
+    "exponent": 0.1207958632681525,
+    "exponentHalf": 0.014515731942735557,
+    "a0": 1.0737620441212807,
+    "df": 5,
+    "ratioRMSE": 5.4738431733831116e-05,
+    "reducedChiSquared": 1.4432574464312078,
+    "atBound": false,
+    "clipped": false
+  },
+  "generatedSites": 11173,
+  "generatedSafeOrder": 16,
+  "defaultOmegaDifferenceVsPython": 5.917488721252084e-14,
+  "defaultIntervalDifferenceVsPython": 4.461044381121049e-12,
+  "generatedOmegaDifferenceVsReference": 7.394085344003543e-14,
+  "cheng802PointMaxFrequencyError": 1.3677947663381929e-13,
+  "chengMaxGroupRelationError": 2.677550040238555e-15,
+  "automatedTests": 69,
+  "browserPreview": "Unavailable; DOM contract tests and exact offline module-worker execution completed."
+}
